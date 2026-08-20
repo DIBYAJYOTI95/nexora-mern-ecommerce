@@ -1,0 +1,12 @@
+{
+  "name": "nexora-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXORA Production-Ready MERN Stack E-Commerce Platform",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "build:frontend": "cd frontend && npm run build"
+  }
+}
